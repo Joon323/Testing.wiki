@@ -2,5 +2,6 @@ Packages:
 
 - [Columnize](https://github.com/ryanuber/columnize)
 - [Drone](https://github.com/appleboy/drone-discord)
+- [Go-Sharding](https://github.com/jonas747/dshardmanager)
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
 - [Whosu!](https://github.com/thehowl/whosu)
