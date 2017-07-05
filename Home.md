@@ -4,7 +4,7 @@ Packages:
 - [Columnize](https://github.com/ryanuber/columnize)
 - [Drone](https://github.com/appleboy/drone-discord)
 - [Go-Sharding](https://github.com/jonas747/dshardmanager)
-- [Go-Strawpoll](https://github.com/liaoarden/gostrawpoll) [API](https://github.com/strawpoll/strawpoll/wiki/API)
+- [Go-Strawpoll](https://github.com/liaoarden/gostrawpoll) | [API](https://github.com/strawpoll/strawpoll/wiki/API)
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
 - [Pokedex](https://pokeapi.co/)
 - [Whosu!](https://github.com/thehowl/whosu)
