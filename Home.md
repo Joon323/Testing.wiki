@@ -10,6 +10,7 @@ Packages:
 - [Go-Strawpoll](https://github.com/liaoarden/gostrawpoll) | [API](https://github.com/strawpoll/strawpoll/wiki/API)
 - [Go-TMDb](https://github.com/ryanbradynd05/go-tmdb) | [API](https://www.themoviedb.org/documentation/api)
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
+- [GoXML2JSON](https://github.com/basgys/goxml2json)
 - [Numbers](http://numbersapi.com/#random/trivia)
 - [Pokedex](https://pokeapi.co/)
 - [Whosu!](https://github.com/thehowl/whosu)
