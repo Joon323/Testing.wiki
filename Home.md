@@ -2,7 +2,7 @@ Packages:
 
 - [Astrologer](https://github.com/sandipbgt/theastrologer-api)
 - [Columnize](https://github.com/ryanuber/columnize)
-- [Dream](https://github.com/Necroforger/dream)
+- [Dream](https://github.com/Necroforger/dream) | [Fantasia](https://github.com/Necroforger/Fantasia)
 - [Drone](https://github.com/appleboy/drone-discord)
 - [Go-Sharding](https://github.com/jonas747/dshardmanager)
 - [Go-Spotify](https://github.com/zmb3/spotify)
