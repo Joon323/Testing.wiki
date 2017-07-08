@@ -12,6 +12,7 @@ Packages:
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
 - [GoXML2JSON](https://github.com/basgys/goxml2json)
 - [Marvel Comics](https://developer.marvel.com/)
+- [News](https://newsapi.org/#documentation)
 - [Numbers](http://numbersapi.com/#random/trivia)
 - [Pokedex](https://pokeapi.co/)
 - [Whosu!](https://github.com/thehowl/whosu)
