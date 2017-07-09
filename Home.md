@@ -1,5 +1,6 @@
 Packages:
 
+- [API Collection](https://github.com/toddmotto/public-apis)
 - [Astrologer](https://github.com/sandipbgt/theastrologer-api)
 - [Color](http://www.thecolorapi.com/docs)
 - [Columnize](https://github.com/ryanuber/columnize)
