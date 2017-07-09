@@ -3,7 +3,7 @@ Packages:
 - [Astrologer](https://github.com/sandipbgt/theastrologer-api)
 - [Color](http://www.thecolorapi.com/docs)
 - [Columnize](https://github.com/ryanuber/columnize)
-- [Dog Facts](https://github.com/kinduff/dog-api)
+- [Dog Facts](https://github.com/kinduff/dog-api) | [Cat Facts](https://catfact.ninja/#!/Cat_Facts/fact)
 - [Dream](https://github.com/Necroforger/dream) | [Fantasia](https://github.com/Necroforger/Fantasia)
 - [Drone](https://github.com/appleboy/drone-discord)
 - [Go-Sharding](https://github.com/jonas747/dshardmanager)
