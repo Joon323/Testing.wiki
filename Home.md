@@ -12,6 +12,7 @@ Packages:
 - [Go-TMDb](https://github.com/ryanbradynd05/go-tmdb) | [API](https://www.themoviedb.org/documentation/api)
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
 - [GoXML2JSON](https://github.com/basgys/goxml2json)
+- [JSON2GO](https://mholt.github.io/json-to-go/)
 - [Marvel Comics](https://developer.marvel.com/)
 - [News](https://newsapi.org/#documentation)
 - [Numbers](http://numbersapi.com/#random/trivia)
