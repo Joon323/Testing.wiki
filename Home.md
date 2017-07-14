@@ -2,6 +2,7 @@ Packages:
 
 - [API Collection](https://github.com/toddmotto/public-apis)
 - [Astrologer](https://github.com/sandipbgt/theastrologer-api)
+- [Caching HTTP](https://stackoverflow.com/questions/32882790/how-to-cache-http-response-in-golang)
 - [Color](http://www.thecolorapi.com/docs)
 - [Columnize](https://github.com/ryanuber/columnize)
 - [Dog Facts](https://github.com/kinduff/dog-api) | [Cat Facts](https://catfact.ninja/#!/Cat_Facts/fact)
