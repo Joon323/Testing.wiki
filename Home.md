@@ -5,6 +5,7 @@ Packages:
 - [Caching HTTP](https://stackoverflow.com/questions/32882790/how-to-cache-http-response-in-golang)
 - [Color](http://www.thecolorapi.com/docs)
 - [Columnize](https://github.com/ryanuber/columnize)
+- [Countries](https://github.com/fayder/restcountries)
 - [Dog Facts](https://github.com/kinduff/dog-api) | [Cat Facts](https://catfact.ninja/#!/Cat_Facts/fact)
 - [Dream](https://github.com/Necroforger/dream) | [Fantasia](https://github.com/Necroforger/Fantasia)
 - [Drone](https://github.com/appleboy/drone-discord)
