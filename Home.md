@@ -20,4 +20,5 @@ Packages:
 - [News](https://newsapi.org/#documentation)
 - [Numbers](http://numbersapi.com/#random/trivia)
 - [Pokedex](https://pokeapi.co/)
+- [Snapple Real Facts](https://www.snapple.com/real-facts)
 - [Whosu!](https://github.com/thehowl/whosu)
