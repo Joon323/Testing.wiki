@@ -1,6 +1,6 @@
 Packages:
 
-- [API Collection](https://github.com/toddmotto/public-apis)
+- [API Collection](https://github.com/toddmotto/public-apis) | [2] (https://github.com/abhishekbanthia/Public-APIs)
 - [Astrologer](https://github.com/sandipbgt/theastrologer-api)
 - [Caching HTTP](https://stackoverflow.com/questions/32882790/how-to-cache-http-response-in-golang)
 - [Color](http://www.thecolorapi.com/docs)
