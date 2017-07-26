@@ -22,4 +22,4 @@ Packages:
 - [Numbers](http://numbersapi.com/#random/trivia)
 - [Pokedex](https://pokeapi.co/)
 - [Snapple Real Facts](https://www.snapple.com/real-facts)
-- [Whosu!](https://github.com/thehowl/whosu)
+- [Whosu!](https://github.com/thehowl/whosu) | [Gosu!](https://github.com/animenotifier/osu) | [API](https://github.com/ppy/osu-api/wiki)
