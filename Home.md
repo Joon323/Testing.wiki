@@ -23,4 +23,5 @@ Packages:
 - [Overwatch](https://github.com/sdwolfe32/ovrstat) | [PUBG](https://github.com/albshin/go-pubg)
 - [Pokedex](https://pokeapi.co/)
 - [Snapple Real Facts](https://www.snapple.com/real-facts)
+- [Units](https://github.com/martinlindhe/unit)
 - [Whosu!](https://github.com/thehowl/whosu) | [Gosu!](https://github.com/animenotifier/osu) | [API](https://github.com/ppy/osu-api/wiki)
