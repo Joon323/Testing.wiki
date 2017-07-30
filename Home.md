@@ -16,7 +16,7 @@ Packages:
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
 - [GoXML2JSON](https://github.com/basgys/goxml2json)
 - [Joke: Yomomma](http://api.yomomma.info/)
-- [JSON2GO](https://mholt.github.io/json-to-go/)
+- [JSON2GO](https://mholt.github.io/json-to-go/) | [Regexp](https://regex-golang.appspot.com/assets/html/index.html)
 - [Marvel Comics](https://developer.marvel.com/)
 - [News](https://newsapi.org/#documentation)
 - [Numbers](http://numbersapi.com/#random/trivia)
