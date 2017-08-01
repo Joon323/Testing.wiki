@@ -18,13 +18,13 @@ Packages:
 - [JSON2GO](https://mholt.github.io/json-to-go/) | [Regexp](https://regex-golang.appspot.com/assets/html/index.html)
 - [Marvel Comics](https://developer.marvel.com/)
 - [News](https://newsapi.org/#documentation)
-- [Numbers](http://numbersapi.com/#random/trivia)
 - [Overwatch](https://github.com/sdwolfe32/ovrstat) | [PUBG](https://github.com/albshin/go-pubg)
 - [Pokedex](https://pokeapi.co/)
 - [Units](https://github.com/martinlindhe/unit)
 - [Whosu!](https://github.com/thehowl/whosu) | [Gosu!](https://github.com/animenotifier/osu) | [API](https://github.com/ppy/osu-api/wiki)
 
 Fun Facts:
-- [Dog Facts](https://github.com/kinduff/dog-api)
 - [Cat Facts](https://catfact.ninja/#!/Cat_Facts/fact)
+- [Dog Facts](https://github.com/kinduff/dog-api)
+- [Numbers](http://numbersapi.com/#random/trivia)
 - [Snapple Real Facts](https://www.snapple.com/real-facts)
