@@ -6,7 +6,6 @@ Packages:
 - [Color](http://www.thecolorapi.com/docs)
 - [Columnize](https://github.com/ryanuber/columnize)
 - [Countries](https://github.com/fayder/restcountries)
-- [Dog Facts](https://github.com/kinduff/dog-api) | [Cat Facts](https://catfact.ninja/#!/Cat_Facts/fact)
 - [Dream](https://github.com/Necroforger/dream) | [Fantasia](https://github.com/Necroforger/Fantasia)
 - [Drone](https://github.com/appleboy/drone-discord)
 - [Go-Sharding](https://github.com/jonas747/dshardmanager)
@@ -22,6 +21,10 @@ Packages:
 - [Numbers](http://numbersapi.com/#random/trivia)
 - [Overwatch](https://github.com/sdwolfe32/ovrstat) | [PUBG](https://github.com/albshin/go-pubg)
 - [Pokedex](https://pokeapi.co/)
-- [Snapple Real Facts](https://www.snapple.com/real-facts)
 - [Units](https://github.com/martinlindhe/unit)
 - [Whosu!](https://github.com/thehowl/whosu) | [Gosu!](https://github.com/animenotifier/osu) | [API](https://github.com/ppy/osu-api/wiki)
+
+Fun Facts:
+- [Dog Facts](https://github.com/kinduff/dog-api)
+- [Cat Facts](https://catfact.ninja/#!/Cat_Facts/fact)
+- [Snapple Real Facts](https://www.snapple.com/real-facts)
