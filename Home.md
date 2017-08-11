@@ -7,6 +7,7 @@ Packages:
 - [Color](http://www.thecolorapi.com/docs)
 - [Columnize](https://github.com/ryanuber/columnize)
 - [Countries](https://github.com/fayder/restcountries)
+- [Discord Status API](https://status.discordapp.com/api/v2)
 - [Dream](https://github.com/Necroforger/dream) | [Fantasia](https://github.com/Necroforger/Fantasia)
 - [Drone](https://github.com/appleboy/drone-discord)
 - [Go-Sharding](https://github.com/jonas747/dshardmanager)
