@@ -15,6 +15,7 @@ Packages:
 - [Go-Strawpoll](https://github.com/liaoarden/gostrawpoll) | [API](https://github.com/strawpoll/strawpoll/wiki/API)
 - [Go-TMDb](https://github.com/ryanbradynd05/go-tmdb) | [API](https://www.themoviedb.org/documentation/api)
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
+- [Go-Wikipedia](https://github.com/seppo0010/wikipedia-go)
 - [GoXML2JSON](https://github.com/basgys/goxml2json)
 - [Joke: Yomomma](http://api.yomomma.info/)
 - [JSON2GO](https://mholt.github.io/json-to-go/) | [Regexp](https://regex-golang.appspot.com/assets/html/index.html)
