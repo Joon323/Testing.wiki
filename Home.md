@@ -4,6 +4,7 @@ Packages:
 - [Anilist API](https://anilist-api.readthedocs.io/en/latest/anime.html)
 - [Astrologer](https://github.com/sandipbgt/theastrologer-api)
 - [Caching HTTP](https://stackoverflow.com/questions/32882790/how-to-cache-http-response-in-golang)
+- [Calculator](https://github.com/alfredxing/calc)
 - [Color](http://www.thecolorapi.com/docs)
 - [Columnize](https://github.com/ryanuber/columnize)
 - [Countries](https://github.com/fayder/restcountries)
