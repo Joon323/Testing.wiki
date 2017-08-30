@@ -3,6 +3,7 @@ Packages:
 - [API Collection](https://github.com/toddmotto/public-apis) | [2](https://github.com/abhishekbanthia/Public-APIs)
 - [Anilist API](https://anilist-api.readthedocs.io/en/latest/anime.html)
 - [Astrologer](https://github.com/sandipbgt/theastrologer-api)
+- [Barcode](https://github.com/boombuler/barcode)
 - [Caching HTTP](https://stackoverflow.com/questions/32882790/how-to-cache-http-response-in-golang)
 - [Calculator](https://github.com/alfredxing/calc)
 - [Color](http://www.thecolorapi.com/docs)
