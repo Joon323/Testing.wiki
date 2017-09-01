@@ -1,1 +1,2 @@
-[Hearthstone](https://hearthstonejson.com/docs/cards.html)
+Game Sources:
+-[Hearthstone](https://hearthstonejson.com/docs/cards.html)
