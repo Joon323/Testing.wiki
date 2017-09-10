@@ -22,7 +22,7 @@ Packages:
 - [Go-TMDb](https://github.com/ryanbradynd05/go-tmdb) | [API](https://www.themoviedb.org/documentation/api)
 - [Go-Translate](https://github.com/aerokite/go-google-translate)
 - [Go-Wikipedia](https://github.com/seppo0010/wikipedia-go)
-- [GoXML2JSON](https://github.com/basgys/goxml2json) | [JsonParser](https://github.com/buger/jsonparser)
+- [GoXML2JSON](https://github.com/basgys/goxml2json) | [JsonParser](https://github.com/buger/jsonparser) | [Inflect](https://github.com/martinusso/inflect)
 - [Joke: Yomomma](http://api.yomomma.info/)
 - [JSON2GO](https://mholt.github.io/json-to-go/) | [Regexp](https://regex-golang.appspot.com/assets/html/index.html)
 - [Marvel Comics](https://developer.marvel.com/)
