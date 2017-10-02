@@ -13,6 +13,7 @@ Packages:
 - [Dream](https://github.com/Necroforger/dream) | [Fantasia](https://github.com/Necroforger/Fantasia)
 - [Drone](https://github.com/appleboy/drone-discord)
 - [Elements](https://github.com/Bowserinator/Periodic-Table-JSON)
+- [Go-Avatar](https://github.com/o1egl/govatar)
 - [Go-Currency](https://github.com/DiSiqueira/GoCurrency)
 - [Go-Graphics](https://github.com/fogleman/gg)
 - [Go-Holiday](https://github.com/joshtronic/go-holidayapi) | [API](https://holidayapi.com/)
